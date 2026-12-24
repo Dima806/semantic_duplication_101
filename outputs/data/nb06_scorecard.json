@@ -1,0 +1,35 @@
+{
+  "exact": {
+    "recall_by_type": {
+      "exact": 1.0,
+      "renamed": 0.0,
+      "restructured": 0.0,
+      "semantic": 0.0
+    },
+    "recall": 0.1,
+    "precision": 1.0,
+    "traps_flagged": "0/5"
+  },
+  "token": {
+    "recall_by_type": {
+      "exact": 1.0,
+      "renamed": 1.0,
+      "restructured": 0.0,
+      "semantic": 0.0
+    },
+    "recall": 0.3,
+    "precision": 0.59,
+    "traps_flagged": "2/5"
+  },
+  "embedding": {
+    "recall_by_type": {
+      "exact": 1.0,
+      "renamed": 1.0,
+      "restructured": 0.8,
+      "semantic": 0.6
+    },
+    "recall": 0.77,
+    "precision": 0.39,
+    "traps_flagged": "5/5"
+  }
+}

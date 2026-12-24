@@ -1,0 +1,24 @@
+{
+  "framework": [
+    {
+      "decision": "reuse",
+      "when": "Equivalent, and one call site should defer to the other",
+      "evidence": "same outputs on every probe; a clear owner to keep"
+    },
+    {
+      "decision": "consolidate",
+      "when": "Equivalent duplicates with no reason to differ",
+      "evidence": "same outputs on every probe; callers are compatible"
+    },
+    {
+      "decision": "keep-separate",
+      "when": "Similar shape, but the behaviour genuinely differs",
+      "evidence": "outputs differ on at least one probe (the look-alike case)"
+    },
+    {
+      "decision": "hold",
+      "when": "Equivalence cannot be established",
+      "evidence": "cannot run it, or no inputs to probe (the WITHHOLD rule)"
+    }
+  ]
+}

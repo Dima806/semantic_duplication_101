@@ -1,0 +1,6 @@
+{
+  "true_pairs": 100,
+  "cross_tree_true_pairs": 80,
+  "embedding_true_positives": 77,
+  "cross_tree_recovered": 60
+}

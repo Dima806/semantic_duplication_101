@@ -1,0 +1,20 @@
+{
+  "layers": [
+    {
+      "name": "Linters + type checker (ruff, ty)",
+      "role": "the foundation: syntax, style, types"
+    },
+    {
+      "name": "Vulture",
+      "role": "dead code (inventory to review)"
+    },
+    {
+      "name": "Convention checks",
+      "role": "project rules, e.g. embeddings-local-only"
+    },
+    {
+      "name": "Slopo",
+      "role": "semantic duplication, with triage"
+    }
+  ]
+}

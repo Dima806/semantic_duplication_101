@@ -1,0 +1,50 @@
+{
+  "exact": {
+    "name": "exact",
+    "threshold": 1.0,
+    "recall_by_type": {
+      "exact": 1.0,
+      "renamed": 0.0,
+      "restructured": 0.0,
+      "semantic": 0.0
+    },
+    "recall_overall": 0.1,
+    "precision": 1.0,
+    "predicted": 10,
+    "true_positives": 10,
+    "traps_flagged": 0,
+    "traps_total": 5
+  },
+  "token": {
+    "name": "token",
+    "threshold": 0.6,
+    "recall_by_type": {
+      "exact": 1.0,
+      "renamed": 1.0,
+      "restructured": 0.0,
+      "semantic": 0.0
+    },
+    "recall_overall": 0.3,
+    "precision": 0.5882,
+    "predicted": 51,
+    "true_positives": 30,
+    "traps_flagged": 2,
+    "traps_total": 5
+  },
+  "embedding": {
+    "name": "embedding",
+    "threshold": 0.8,
+    "recall_by_type": {
+      "exact": 1.0,
+      "renamed": 1.0,
+      "restructured": 0.8,
+      "semantic": 0.6
+    },
+    "recall_overall": 0.77,
+    "precision": 0.3929,
+    "predicted": 196,
+    "true_positives": 77,
+    "traps_flagged": 5,
+    "traps_total": 5
+  }
+}

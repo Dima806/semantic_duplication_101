@@ -1,0 +1,81 @@
+{
+  "records": [
+    {
+      "detector": "exact",
+      "clone_type": "Type-1 (exact)",
+      "clone_short": "exact",
+      "recall": 1.0
+    },
+    {
+      "detector": "exact",
+      "clone_type": "Type-2 (renamed)",
+      "clone_short": "renamed",
+      "recall": 0.0
+    },
+    {
+      "detector": "exact",
+      "clone_type": "Type-3 (restructured)",
+      "clone_short": "restructured",
+      "recall": 0.0
+    },
+    {
+      "detector": "exact",
+      "clone_type": "Type-4 (semantic)",
+      "clone_short": "semantic",
+      "recall": 0.0
+    },
+    {
+      "detector": "token",
+      "clone_type": "Type-1 (exact)",
+      "clone_short": "exact",
+      "recall": 1.0
+    },
+    {
+      "detector": "token",
+      "clone_type": "Type-2 (renamed)",
+      "clone_short": "renamed",
+      "recall": 1.0
+    },
+    {
+      "detector": "token",
+      "clone_type": "Type-3 (restructured)",
+      "clone_short": "restructured",
+      "recall": 0.0
+    },
+    {
+      "detector": "token",
+      "clone_type": "Type-4 (semantic)",
+      "clone_short": "semantic",
+      "recall": 0.0
+    },
+    {
+      "detector": "embedding",
+      "clone_type": "Type-1 (exact)",
+      "clone_short": "exact",
+      "recall": 1.0
+    },
+    {
+      "detector": "embedding",
+      "clone_type": "Type-2 (renamed)",
+      "clone_short": "renamed",
+      "recall": 1.0
+    },
+    {
+      "detector": "embedding",
+      "clone_type": "Type-3 (restructured)",
+      "clone_short": "restructured",
+      "recall": 0.8
+    },
+    {
+      "detector": "embedding",
+      "clone_type": "Type-4 (semantic)",
+      "clone_short": "semantic",
+      "recall": 0.6
+    }
+  ],
+  "thresholds": {
+    "exact": 1.0,
+    "token": 0.6,
+    "embedding": 0.8
+  }
+}

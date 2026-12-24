@@ -1,0 +1,24 @@
+{
+  "missed_by_token": [
+    {
+      "clone_type": "Type-3",
+      "pair": "celsius_to_f / celsius_fahrenheit",
+      "token_similarity": 0.0
+    },
+    {
+      "clone_type": "Type-3",
+      "pair": "count_positives / count_positive_values",
+      "token_similarity": 0.214
+    },
+    {
+      "clone_type": "Type-4",
+      "pair": "celsius_to_f / to_fahrenheit",
+      "token_similarity": 0.0
+    },
+    {
+      "clone_type": "Type-4",
+      "pair": "count_positives / number_above_zero",
+      "token_similarity": 0.0
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+# Configuration for semantic_duplication_101.
+# Seeds, the local embedding model, detector thresholds, and scan scope.
+
+# Seed for the corpus generator and any stochastic step. Reproducibility.
+seed: 7
+
+embedding:
+  # Local sentence-transformers model id (no provider prefix means it runs locally
+  # and keyless, downloaded once to the local cache). The from-scratch feature
+  # embedding is used by default; this model is the "real model" shown in nb02.
+  model: all-MiniLM-L6-v2
+  dimensions: 384
+  # Privacy guarantee: no remote endpoint and no API key. Code never leaves the box.
+  # Checked by tools/check_conventions.py (embeddings-local-only).
+  local_only: true
+
+# Cosine / overlap similarity thresholds at which a pair is called a duplicate.
+thresholds:
+  exact: 1.0
+  token: 0.60
+  embedding: 0.80
+
+# Scope for a Slopo run. Slopo does not follow .gitignore, so scope it explicitly.
+scan:
+  source_dir: src
+  exclude:
+    - tests/
+    - notebooks/
+
+paths:
+  data_dir: data
+  figures_dir: outputs/figures
+  # JSON backing every figure: the textual and numerical inputs behind each PNG.
+  figure_data_dir: outputs/data

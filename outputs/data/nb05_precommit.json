@@ -1,0 +1,3 @@
+{
+  "pre_commit_config_yaml": "repos:\n  - repo: local\n    hooks:\n      - id: slopo\n        name: slopo (semantic duplication)\n        entry: slopo --config slopo.conf.yaml analyze\n        language: system\n        pass_filenames: false\n        always_run: true\n"
+}

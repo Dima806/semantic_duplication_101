@@ -1,0 +1,12 @@
+{
+  "counts": {
+    "duplicate": 100,
+    "unrelated": 744,
+    "look-alike": 5
+  },
+  "thresholds": {
+    "exact": 1.0,
+    "token": 0.6,
+    "embedding": 0.8
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "trap_pairs": [
+    {
+      "look-alike": "smallest",
+      "mimics": "max_value",
+      "embedding_similarity": 1.0
+    },
+    {
+      "look-alike": "count_below_zero",
+      "mimics": "count_positives",
+      "embedding_similarity": 1.0
+    },
+    {
+      "look-alike": "sum_absolute",
+      "mimics": "sum_list",
+      "embedding_similarity": 0.994
+    },
+    {
+      "look-alike": "copy_items",
+      "mimics": "reverse_list",
+      "embedding_similarity": 0.994
+    },
+    {
+      "look-alike": "count_non_vowels",
+      "mimics": "count_vowels",
+      "embedding_similarity": 1.0
+    }
+  ]
+}

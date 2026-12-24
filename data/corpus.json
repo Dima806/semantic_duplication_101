@@ -1,0 +1,552 @@
+[
+  {
+    "uid": "celsius_to_f::exact",
+    "name": "celsius_to_f",
+    "module": "jobs/nightly/celsius_to_f.py",
+    "source": "# A Type-1 clone: a verbatim copy, differing only in comments and spacing.\ndef celsius_to_f(celsius):\n    return celsius * 9 / 5 + 32\n# (end of the copied block)\n",
+    "behavior": "celsius_to_f",
+    "role": "clone",
+    "clone_type": "Type-1",
+    "origin_uid": "celsius_to_f::original"
+  },
+  {
+    "uid": "celsius_to_f::original",
+    "name": "celsius_to_f",
+    "module": "services/reporting/celsius_to_f.py",
+    "source": "def celsius_to_f(celsius):\n    return celsius * 9 / 5 + 32\n",
+    "behavior": "celsius_to_f",
+    "role": "original",
+    "clone_type": null,
+    "origin_uid": null
+  },
+  {
+    "uid": "celsius_to_f::renamed",
+    "name": "c_to_fahrenheit",
+    "module": "services/ingest/c_to_fahrenheit.py",
+    "source": "def c_to_fahrenheit(temp):\n    return temp * 9 / 5 + 32\n",
+    "behavior": "celsius_to_f",
+    "role": "clone",
+    "clone_type": "Type-2",
+    "origin_uid": "celsius_to_f::original"
+  },
+  {
+    "uid": "celsius_to_f::restructured",
+    "name": "celsius_fahrenheit",
+    "module": "lib/text/celsius_fahrenheit.py",
+    "source": "def celsius_fahrenheit(celsius):\n    scaled = celsius * 9\n    divided = scaled / 5\n    return divided + 32\n",
+    "behavior": "celsius_to_f",
+    "role": "clone",
+    "clone_type": "Type-3",
+    "origin_uid": "celsius_to_f::original"
+  },
+  {
+    "uid": "celsius_to_f::semantic",
+    "name": "to_fahrenheit",
+    "module": "lib/metrics/to_fahrenheit.py",
+    "source": "def to_fahrenheit(celsius):\n    return 32 + 1.8 * celsius\n",
+    "behavior": "celsius_to_f",
+    "role": "clone",
+    "clone_type": "Type-4",
+    "origin_uid": "celsius_to_f::original"
+  },
+  {
+    "uid": "copy_list::distractor",
+    "name": "copy_items",
+    "module": "services/ingest/copy_items.py",
+    "source": "def copy_items(items):\n    output = []\n    for item in items:\n        output.append(item)\n    return output\n",
+    "behavior": "copy_list",
+    "role": "distractor",
+    "clone_type": null,
+    "origin_uid": "reverse_list::original"
+  },
+  {
+    "uid": "count_negatives::distractor",
+    "name": "count_below_zero",
+    "module": "services/ingest/count_below_zero.py",
+    "source": "def count_below_zero(numbers):\n    count = 0\n    for value in numbers:\n        if value < 0:\n            count += 1\n    return count\n",
+    "behavior": "count_negatives",
+    "role": "distractor",
+    "clone_type": null,
+    "origin_uid": "count_positives::original"
+  },
+  {
+    "uid": "count_non_vowels::distractor",
+    "name": "count_non_vowels",
+    "module": "jobs/nightly/count_non_vowels.py",
+    "source": "def count_non_vowels(text):\n    count = 0\n    for char in text:\n        if char not in \"aeiou\":\n            count += 1\n    return count\n",
+    "behavior": "count_non_vowels",
+    "role": "distractor",
+    "clone_type": null,
+    "origin_uid": "count_vowels::original"
+  },
+  {
+    "uid": "count_positives::exact",
+    "name": "count_positives",
+    "module": "lib/metrics/count_positives.py",
+    "source": "# A Type-1 clone: a verbatim copy, differing only in comments and spacing.\ndef count_positives(numbers):\n    count = 0\n    for value in numbers:\n        if value > 0:\n            count += 1\n    return count\n# (end of the copied block)\n",
+    "behavior": "count_positives",
+    "role": "clone",
+    "clone_type": "Type-1",
+    "origin_uid": "count_positives::original"
+  },
+  {
+    "uid": "count_positives::original",
+    "name": "count_positives",
+    "module": "lib/text/count_positives.py",
+    "source": "def count_positives(numbers):\n    count = 0\n    for value in numbers:\n        if value > 0:\n            count += 1\n    return count\n",
+    "behavior": "count_positives",
+    "role": "original",
+    "clone_type": null,
+    "origin_uid": null
+  },
+  {
+    "uid": "count_positives::renamed",
+    "name": "tally_positive",
+    "module": "services/ingest/tally_positive.py",
+    "source": "def tally_positive(values):\n    hits = 0\n    for item in values:\n        if item > 0:\n            hits += 1\n    return hits\n",
+    "behavior": "count_positives",
+    "role": "clone",
+    "clone_type": "Type-2",
+    "origin_uid": "count_positives::original"
+  },
+  {
+    "uid": "count_positives::restructured",
+    "name": "count_positive_values",
+    "module": "services/reporting/count_positive_values.py",
+    "source": "def count_positive_values(numbers):\n    count = 0\n    for index in range(len(numbers)):\n        if numbers[index] > 0:\n            count += 1\n    return count\n",
+    "behavior": "count_positives",
+    "role": "clone",
+    "clone_type": "Type-3",
+    "origin_uid": "count_positives::original"
+  },
+  {
+    "uid": "count_positives::semantic",
+    "name": "number_above_zero",
+    "module": "jobs/nightly/number_above_zero.py",
+    "source": "def number_above_zero(numbers):\n    return sum(1 for value in numbers if value > 0)\n",
+    "behavior": "count_positives",
+    "role": "clone",
+    "clone_type": "Type-4",
+    "origin_uid": "count_positives::original"
+  },
+  {
+    "uid": "count_vowels::exact",
+    "name": "count_vowels",
+    "module": "services/ingest/count_vowels.py",
+    "source": "# A Type-1 clone: a verbatim copy, differing only in comments and spacing.\ndef count_vowels(text):\n    count = 0\n    for char in text:\n        if char in \"aeiou\":\n            count += 1\n    return count\n# (end of the copied block)\n",
+    "behavior": "count_vowels",
+    "role": "clone",
+    "clone_type": "Type-1",
+    "origin_uid": "count_vowels::original"
+  },
+  {
+    "uid": "count_vowels::original",
+    "name": "count_vowels",
+    "module": "services/reporting/count_vowels.py",
+    "source": "def count_vowels(text):\n    count = 0\n    for char in text:\n        if char in \"aeiou\":\n            count += 1\n    return count\n",
+    "behavior": "count_vowels",
+    "role": "original",
+    "clone_type": null,
+    "origin_uid": null
+  },
+  {
+    "uid": "count_vowels::renamed",
+    "name": "vowel_count",
+    "module": "lib/text/vowel_count.py",
+    "source": "def vowel_count(word):\n    total = 0\n    for letter in word:\n        if letter in \"aeiou\":\n            total += 1\n    return total\n",
+    "behavior": "count_vowels",
+    "role": "clone",
+    "clone_type": "Type-2",
+    "origin_uid": "count_vowels::original"
+  },
+  {
+    "uid": "count_vowels::restructured",
+    "name": "count_vowel_chars",
+    "module": "lib/metrics/count_vowel_chars.py",
+    "source": "def count_vowel_chars(text):\n    count = 0\n    for position in range(len(text)):\n        if text[position] in \"aeiou\":\n            count += 1\n    return count\n",
+    "behavior": "count_vowels",
+    "role": "clone",
+    "clone_type": "Type-3",
+    "origin_uid": "count_vowels::original"
+  },
+  {
+    "uid": "count_vowels::semantic",
+    "name": "number_of_vowels",
+    "module": "jobs/nightly/number_of_vowels.py",
+    "source": "def number_of_vowels(text):\n    return sum(1 for char in text if char in set(\"aeiou\"))\n",
+    "behavior": "count_vowels",
+    "role": "clone",
+    "clone_type": "Type-4",
+    "origin_uid": "count_vowels::original"
+  },
+  {
+    "uid": "factorial::exact",
+    "name": "factorial",
+    "module": "jobs/nightly/factorial.py",
+    "source": "# A Type-1 clone: a verbatim copy, differing only in comments and spacing.\ndef factorial(n):\n    result = 1\n    for multiplier in range(2, n + 1):\n        result *= multiplier\n    return result\n# (end of the copied block)\n",
+    "behavior": "factorial",
+    "role": "clone",
+    "clone_type": "Type-1",
+    "origin_uid": "factorial::original"
+  },
+  {
+    "uid": "factorial::original",
+    "name": "factorial",
+    "module": "lib/text/factorial.py",
+    "source": "def factorial(n):\n    result = 1\n    for multiplier in range(2, n + 1):\n        result *= multiplier\n    return result\n",
+    "behavior": "factorial",
+    "role": "original",
+    "clone_type": null,
+    "origin_uid": null
+  },
+  {
+    "uid": "factorial::renamed",
+    "name": "fact",
+    "module": "lib/metrics/fact.py",
+    "source": "def fact(k):\n    product = 1\n    for factor in range(2, k + 1):\n        product *= factor\n    return product\n",
+    "behavior": "factorial",
+    "role": "clone",
+    "clone_type": "Type-2",
+    "origin_uid": "factorial::original"
+  },
+  {
+    "uid": "factorial::restructured",
+    "name": "factorial_while",
+    "module": "services/ingest/factorial_while.py",
+    "source": "def factorial_while(n):\n    result = 1\n    current = n\n    while current > 1:\n        result *= current\n        current -= 1\n    return result\n",
+    "behavior": "factorial",
+    "role": "clone",
+    "clone_type": "Type-3",
+    "origin_uid": "factorial::original"
+  },
+  {
+    "uid": "factorial::semantic",
+    "name": "factorial_recursive",
+    "module": "services/reporting/factorial_recursive.py",
+    "source": "def factorial_recursive(n):\n    if n <= 1:\n        return 1\n    return n * factorial_recursive(n - 1)\n",
+    "behavior": "factorial",
+    "role": "clone",
+    "clone_type": "Type-4",
+    "origin_uid": "factorial::original"
+  },
+  {
+    "uid": "fibonacci::exact",
+    "name": "fib",
+    "module": "jobs/nightly/fib.py",
+    "source": "# A Type-1 clone: a verbatim copy, differing only in comments and spacing.\ndef fib(n):\n    a = 0\n    b = 1\n    for _ in range(n):\n        a, b = b, a + b\n    return a\n# (end of the copied block)\n",
+    "behavior": "fibonacci",
+    "role": "clone",
+    "clone_type": "Type-1",
+    "origin_uid": "fibonacci::original"
+  },
+  {
+    "uid": "fibonacci::original",
+    "name": "fib",
+    "module": "lib/metrics/fib.py",
+    "source": "def fib(n):\n    a = 0\n    b = 1\n    for _ in range(n):\n        a, b = b, a + b\n    return a\n",
+    "behavior": "fibonacci",
+    "role": "original",
+    "clone_type": null,
+    "origin_uid": null
+  },
+  {
+    "uid": "fibonacci::renamed",
+    "name": "fibonacci",
+    "module": "lib/text/fibonacci.py",
+    "source": "def fibonacci(count):\n    first = 0\n    second = 1\n    for _ in range(count):\n        first, second = second, first + second\n    return first\n",
+    "behavior": "fibonacci",
+    "role": "clone",
+    "clone_type": "Type-2",
+    "origin_uid": "fibonacci::original"
+  },
+  {
+    "uid": "fibonacci::restructured",
+    "name": "fib_iter",
+    "module": "services/reporting/fib_iter.py",
+    "source": "def fib_iter(n):\n    previous = 0\n    current = 1\n    for _ in range(n):\n        nxt = previous + current\n        previous = current\n        current = nxt\n    return previous\n",
+    "behavior": "fibonacci",
+    "role": "clone",
+    "clone_type": "Type-3",
+    "origin_uid": "fibonacci::original"
+  },
+  {
+    "uid": "fibonacci::semantic",
+    "name": "fib_recursive",
+    "module": "services/ingest/fib_recursive.py",
+    "source": "def fib_recursive(n):\n    if n < 2:\n        return n\n    return fib_recursive(n - 1) + fib_recursive(n - 2)\n",
+    "behavior": "fibonacci",
+    "role": "clone",
+    "clone_type": "Type-4",
+    "origin_uid": "fibonacci::original"
+  },
+  {
+    "uid": "max_value::exact",
+    "name": "max_value",
+    "module": "lib/text/max_value.py",
+    "source": "# A Type-1 clone: a verbatim copy, differing only in comments and spacing.\ndef max_value(numbers):\n    best = numbers[0]\n    for value in numbers[1:]:\n        if value > best:\n            best = value\n    return best\n# (end of the copied block)\n",
+    "behavior": "max_value",
+    "role": "clone",
+    "clone_type": "Type-1",
+    "origin_uid": "max_value::original"
+  },
+  {
+    "uid": "max_value::original",
+    "name": "max_value",
+    "module": "lib/metrics/max_value.py",
+    "source": "def max_value(numbers):\n    best = numbers[0]\n    for value in numbers[1:]:\n        if value > best:\n            best = value\n    return best\n",
+    "behavior": "max_value",
+    "role": "original",
+    "clone_type": null,
+    "origin_uid": null
+  },
+  {
+    "uid": "max_value::renamed",
+    "name": "largest",
+    "module": "services/reporting/largest.py",
+    "source": "def largest(items):\n    top = items[0]\n    for element in items[1:]:\n        if element > top:\n            top = element\n    return top\n",
+    "behavior": "max_value",
+    "role": "clone",
+    "clone_type": "Type-2",
+    "origin_uid": "max_value::original"
+  },
+  {
+    "uid": "max_value::restructured",
+    "name": "running_max",
+    "module": "jobs/nightly/running_max.py",
+    "source": "def running_max(numbers):\n    best = numbers[0]\n    for index in range(1, len(numbers)):\n        candidate = numbers[index]\n        if best < candidate:\n            best = candidate\n    return best\n",
+    "behavior": "max_value",
+    "role": "clone",
+    "clone_type": "Type-3",
+    "origin_uid": "max_value::original"
+  },
+  {
+    "uid": "max_value::semantic",
+    "name": "peak",
+    "module": "services/ingest/peak.py",
+    "source": "def peak(numbers):\n    return max(numbers)\n",
+    "behavior": "max_value",
+    "role": "clone",
+    "clone_type": "Type-4",
+    "origin_uid": "max_value::original"
+  },
+  {
+    "uid": "mean_value::exact",
+    "name": "mean_value",
+    "module": "lib/metrics/mean_value.py",
+    "source": "# A Type-1 clone: a verbatim copy, differing only in comments and spacing.\ndef mean_value(numbers):\n    total = 0\n    for value in numbers:\n        total += value\n    return total / len(numbers)\n# (end of the copied block)\n",
+    "behavior": "mean_value",
+    "role": "clone",
+    "clone_type": "Type-1",
+    "origin_uid": "mean_value::original"
+  },
+  {
+    "uid": "mean_value::original",
+    "name": "mean_value",
+    "module": "services/reporting/mean_value.py",
+    "source": "def mean_value(numbers):\n    total = 0\n    for value in numbers:\n        total += value\n    return total / len(numbers)\n",
+    "behavior": "mean_value",
+    "role": "original",
+    "clone_type": null,
+    "origin_uid": null
+  },
+  {
+    "uid": "mean_value::renamed",
+    "name": "average",
+    "module": "jobs/nightly/average.py",
+    "source": "def average(samples):\n    running = 0\n    for sample in samples:\n        running += sample\n    return running / len(samples)\n",
+    "behavior": "mean_value",
+    "role": "clone",
+    "clone_type": "Type-2",
+    "origin_uid": "mean_value::original"
+  },
+  {
+    "uid": "mean_value::restructured",
+    "name": "mean_via_count",
+    "module": "lib/text/mean_via_count.py",
+    "source": "def mean_via_count(numbers):\n    total = 0\n    count = 0\n    for value in numbers:\n        total += value\n        count += 1\n    return total / count\n",
+    "behavior": "mean_value",
+    "role": "clone",
+    "clone_type": "Type-3",
+    "origin_uid": "mean_value::original"
+  },
+  {
+    "uid": "mean_value::semantic",
+    "name": "arithmetic_mean",
+    "module": "services/ingest/arithmetic_mean.py",
+    "source": "def arithmetic_mean(numbers):\n    return sum(numbers) / len(numbers)\n",
+    "behavior": "mean_value",
+    "role": "clone",
+    "clone_type": "Type-4",
+    "origin_uid": "mean_value::original"
+  },
+  {
+    "uid": "min_value::distractor",
+    "name": "smallest",
+    "module": "jobs/nightly/smallest.py",
+    "source": "def smallest(numbers):\n    best = numbers[0]\n    for value in numbers[1:]:\n        if value < best:\n            best = value\n    return best\n",
+    "behavior": "min_value",
+    "role": "distractor",
+    "clone_type": null,
+    "origin_uid": "max_value::original"
+  },
+  {
+    "uid": "reverse_list::exact",
+    "name": "reverse_list",
+    "module": "lib/metrics/reverse_list.py",
+    "source": "# A Type-1 clone: a verbatim copy, differing only in comments and spacing.\ndef reverse_list(items):\n    result = []\n    for item in items:\n        result.insert(0, item)\n    return result\n# (end of the copied block)\n",
+    "behavior": "reverse_list",
+    "role": "clone",
+    "clone_type": "Type-1",
+    "origin_uid": "reverse_list::original"
+  },
+  {
+    "uid": "reverse_list::original",
+    "name": "reverse_list",
+    "module": "services/reporting/reverse_list.py",
+    "source": "def reverse_list(items):\n    result = []\n    for item in items:\n        result.insert(0, item)\n    return result\n",
+    "behavior": "reverse_list",
+    "role": "original",
+    "clone_type": null,
+    "origin_uid": null
+  },
+  {
+    "uid": "reverse_list::renamed",
+    "name": "flip",
+    "module": "services/ingest/flip.py",
+    "source": "def flip(seq):\n    output = []\n    for element in seq:\n        output.insert(0, element)\n    return output\n",
+    "behavior": "reverse_list",
+    "role": "clone",
+    "clone_type": "Type-2",
+    "origin_uid": "reverse_list::original"
+  },
+  {
+    "uid": "reverse_list::restructured",
+    "name": "reverse_by_index",
+    "module": "jobs/nightly/reverse_by_index.py",
+    "source": "def reverse_by_index(items):\n    output = []\n    for index in range(len(items) - 1, -1, -1):\n        output.append(items[index])\n    return output\n",
+    "behavior": "reverse_list",
+    "role": "clone",
+    "clone_type": "Type-3",
+    "origin_uid": "reverse_list::original"
+  },
+  {
+    "uid": "reverse_list::semantic",
+    "name": "reversed_items",
+    "module": "lib/text/reversed_items.py",
+    "source": "def reversed_items(items):\n    return list(reversed(items))\n",
+    "behavior": "reverse_list",
+    "role": "clone",
+    "clone_type": "Type-4",
+    "origin_uid": "reverse_list::original"
+  },
+  {
+    "uid": "sum_absolute::distractor",
+    "name": "sum_absolute",
+    "module": "jobs/nightly/sum_absolute.py",
+    "source": "def sum_absolute(numbers):\n    total = 0\n    for value in numbers:\n        total += abs(value)\n    return total\n",
+    "behavior": "sum_absolute",
+    "role": "distractor",
+    "clone_type": null,
+    "origin_uid": "sum_list::original"
+  },
+  {
+    "uid": "sum_list::exact",
+    "name": "sum_list",
+    "module": "services/ingest/sum_list.py",
+    "source": "# A Type-1 clone: a verbatim copy, differing only in comments and spacing.\ndef sum_list(numbers):\n    total = 0\n    for value in numbers:\n        total += value\n    return total\n# (end of the copied block)\n",
+    "behavior": "sum_list",
+    "role": "clone",
+    "clone_type": "Type-1",
+    "origin_uid": "sum_list::original"
+  },
+  {
+    "uid": "sum_list::original",
+    "name": "sum_list",
+    "module": "jobs/nightly/sum_list.py",
+    "source": "def sum_list(numbers):\n    total = 0\n    for value in numbers:\n        total += value\n    return total\n",
+    "behavior": "sum_list",
+    "role": "original",
+    "clone_type": null,
+    "origin_uid": null
+  },
+  {
+    "uid": "sum_list::renamed",
+    "name": "accumulate",
+    "module": "lib/text/accumulate.py",
+    "source": "def accumulate(seq):\n    running = 0\n    for item in seq:\n        running += item\n    return running\n",
+    "behavior": "sum_list",
+    "role": "clone",
+    "clone_type": "Type-2",
+    "origin_uid": "sum_list::original"
+  },
+  {
+    "uid": "sum_list::restructured",
+    "name": "total_by_index",
+    "module": "services/reporting/total_by_index.py",
+    "source": "def total_by_index(numbers):\n    total = 0\n    index = 0\n    while index < len(numbers):\n        total = total + numbers[index]\n        index += 1\n    return total\n",
+    "behavior": "sum_list",
+    "role": "clone",
+    "clone_type": "Type-3",
+    "origin_uid": "sum_list::original"
+  },
+  {
+    "uid": "sum_list::semantic",
+    "name": "add_up",
+    "module": "lib/metrics/add_up.py",
+    "source": "def add_up(numbers):\n    return sum(numbers)\n",
+    "behavior": "sum_list",
+    "role": "clone",
+    "clone_type": "Type-4",
+    "origin_uid": "sum_list::original"
+  },
+  {
+    "uid": "unique_sorted::exact",
+    "name": "unique_sorted",
+    "module": "lib/metrics/unique_sorted.py",
+    "source": "# A Type-1 clone: a verbatim copy, differing only in comments and spacing.\ndef unique_sorted(items):\n    seen = []\n    for item in items:\n        if item not in seen:\n            seen.append(item)\n    seen.sort()\n    return seen\n# (end of the copied block)\n",
+    "behavior": "unique_sorted",
+    "role": "clone",
+    "clone_type": "Type-1",
+    "origin_uid": "unique_sorted::original"
+  },
+  {
+    "uid": "unique_sorted::original",
+    "name": "unique_sorted",
+    "module": "lib/text/unique_sorted.py",
+    "source": "def unique_sorted(items):\n    seen = []\n    for item in items:\n        if item not in seen:\n            seen.append(item)\n    seen.sort()\n    return seen\n",
+    "behavior": "unique_sorted",
+    "role": "original",
+    "clone_type": null,
+    "origin_uid": null
+  },
+  {
+    "uid": "unique_sorted::renamed",
+    "name": "distinct_sorted",
+    "module": "jobs/nightly/distinct_sorted.py",
+    "source": "def distinct_sorted(values):\n    collected = []\n    for value in values:\n        if value not in collected:\n            collected.append(value)\n    collected.sort()\n    return collected\n",
+    "behavior": "unique_sorted",
+    "role": "clone",
+    "clone_type": "Type-2",
+    "origin_uid": "unique_sorted::original"
+  },
+  {
+    "uid": "unique_sorted::restructured",
+    "name": "sorted_unique",
+    "module": "services/reporting/sorted_unique.py",
+    "source": "def sorted_unique(items):\n    ordered = sorted(items)\n    result = []\n    for item in ordered:\n        if not result or result[-1] != item:\n            result.append(item)\n    return result\n",
+    "behavior": "unique_sorted",
+    "role": "clone",
+    "clone_type": "Type-3",
+    "origin_uid": "unique_sorted::original"
+  },
+  {
+    "uid": "unique_sorted::semantic",
+    "name": "unique_values",
+    "module": "services/ingest/unique_values.py",
+    "source": "def unique_values(items):\n    return sorted(set(items))\n",
+    "behavior": "unique_sorted",
+    "role": "clone",
+    "clone_type": "Type-4",
+    "origin_uid": "unique_sorted::original"
+  }
+]

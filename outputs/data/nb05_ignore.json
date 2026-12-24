@@ -1,0 +1,6 @@
+{
+  "ignore_file": "# slopo.ignore.txt - narrow, reviewed exceptions only.\n# Reviewed 2026-12-24: kept intentionally, tracked in TICKET-123.\ncelsius_to_f::exact :: celsius_to_f::original\n# A module glob is also allowed, for a reviewed vendored tree:\n# lib/vendored/*\n",
+  "hits": 196,
+  "ignored": 1,
+  "kept": 195
+}

@@ -1,0 +1,6 @@
+{
+  "original (Type-1 source)": "def sum_list(numbers):\n    total = 0\n    for value in numbers:\n        total += value\n    return total\n",
+  "renamed (Type-2)": "def accumulate(seq):\n    running = 0\n    for item in seq:\n        running += item\n    return running\n",
+  "restructured (Type-3)": "def total_by_index(numbers):\n    total = 0\n    index = 0\n    while index < len(numbers):\n        total = total + numbers[index]\n        index += 1\n    return total\n",
+  "semantic (Type-4)": "def add_up(numbers):\n    return sum(numbers)\n"
+}
